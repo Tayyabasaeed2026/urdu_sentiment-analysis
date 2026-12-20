@@ -6,8 +6,10 @@ st.set_page_config(page_title="Urdu Sentiment Analysis", page_icon="🎬")
 
 @st.cache_resource
 def load_models():
-model = joblib.load("urdu_sentiment_model.pkl")
-vectorizer = joblib.load("urdu_tfidf_vectorizer.pkl")
+    model =   
+joblib.load("urdu_sentiment_model.pkl")
+    vectorizer = 
+joblib.load("urdu_tfidf_vectorizer.pkl")
     return model, vectorizer
 
 urdu_stopwords = [
